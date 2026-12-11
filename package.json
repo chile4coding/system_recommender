@@ -38,8 +38,8 @@
     "express-validator": "^7.0.1",
     "http-status-codes": "^2.2.0",
     "jsonwebtoken": "^9.0.1",
-    "mongodb": "^5.7.0",
-    "mongoose": "^7.4.1",
+    "mongodb": "^7.10.0",
+    "mongoose": "^9.13.4",
     "multer": "^1.4.5-lts.1",
     "node": "^18.14.0",
     "statuscode": "^0.0.0"
